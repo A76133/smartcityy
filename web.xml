@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+	 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	 xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+	 version="3.1">
+    
+    <servlet>
+        <servlet-name>register</servlet-name>
+        <servlet-class>servlet.RegisterServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>register</servlet-name>
+        <url-pattern>/RegisterServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>login</servlet-name>
+        <servlet-class>servlet.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>login</servlet-name>
+        <url-pattern>/LoginServlet</url-pattern>
+    </servlet-mapping>
+    
+     
+    <servlet>
+        <servlet-name>Admin</servlet-name>
+        <servlet-class>servlet.AdminServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>Admin</servlet-name>
+        <url-pattern>/AdminServlet</url-pattern>
+    </servlet-mapping>
+    
+      
+    <servlet>
+        <servlet-name>logout</servlet-name>
+        <servlet-class>servlet.LogoutServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>logout</servlet-name>
+        <url-pattern>/LogoutServlet</url-pattern>
+    </servlet-mapping>
+    
+      
+    <servlet>
+        <servlet-name>city</servlet-name>
+        <servlet-class>servlet.CityServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>city</servlet-name>
+        <url-pattern>/CityServlet</url-pattern>
+    </servlet-mapping>
+    
+    
+       
+    <servlet>
+        <servlet-name>addcity</servlet-name>
+        <servlet-class>servlet.AddCityServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>addcity</servlet-name>
+        <url-pattern>/AddCityServlet</url-pattern>
+    </servlet-mapping>
+    
+       
+    <servlet>
+        <servlet-name>editcity</servlet-name>
+        <servlet-class>servlet.EditCityServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>editcity</servlet-name>
+        <url-pattern>/EditServlet</url-pattern>
+    </servlet-mapping>
+    
+       
+    <servlet>
+        <servlet-name>deletecity</servlet-name>
+        <servlet-class>servlet.DeleteCityServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>deletecity</servlet-name>
+        <url-pattern>/DeleteServlet</url-pattern>
+    </servlet-mapping>
+    
+       
+    <servlet>
+        <servlet-name>viewcity</servlet-name>
+        <servlet-class>servlet.ViewCityServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>viewcity</servlet-name>
+        <url-pattern>/ViewServlet</url-pattern>
+    </servlet-mapping>
+    
+    
+     <servlet>
+        <servlet-name>feedback</servlet-name>
+        <servlet-class>servlet.FeedbackServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>feedback</servlet-name>
+        <url-pattern>/FeedbackServlet</url-pattern>
+    </servlet-mapping>
+    
+    
+     <servlet>
+        <servlet-name>comment</servlet-name>
+        <servlet-class>servlet.CommentServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>comment</servlet-name>
+        <url-pattern>/CommentServlet</url-pattern>
+    </servlet-mapping>
+    
+    
+     <servlet>
+        <servlet-name>getcomment</servlet-name>
+        <servlet-class>servlet.GetCommentServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>getcomment</servlet-name>
+        <url-pattern>/GetCommentServlet</url-pattern>
+    </servlet-mapping>
+    
+    
+    <session-config>
+        <session-timeout>
+            30
+        </session-timeout>
+    </session-config>
+</web-app>
